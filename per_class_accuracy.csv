@@ -1,0 +1,201 @@
+Class ID,Class Name,Top-1 Accuracy,Top-3 Accuracy,Top-5 Accuracy
+0,Egyptian cat,86.0,92.0,92.0
+1,reel,76.0,80.0,80.0
+2,volleyball,48.0,72.0,78.0
+3,"rocking chair, rocker",40.0,66.0,76.0
+4,lemon,60.0,68.0,80.0
+5,"bullfrog, Rana catesbeiana",50.0,66.0,76.0
+6,basketball,68.0,84.0,86.0
+7,"cliff, drop, drop-off",50.0,80.0,80.0
+8,espresso,76.0,84.0,88.0
+9,"plunger, plumber's helper",42.0,56.0,68.0
+10,parking meter,60.0,76.0,80.0
+11,"German shepherd, German shepherd dog, German police dog, alsatian",74.0,82.0,86.0
+12,"dining table, board",64.0,76.0,86.0
+13,"monarch, monarch butterfly, milkweed butterfly, Danaus plexippus",76.0,88.0,88.0
+14,"brown bear, bruin, Ursus arctos",78.0,90.0,90.0
+15,school bus,64.0,70.0,82.0
+16,"pizza, pizza pie",46.0,74.0,78.0
+17,"guinea pig, Cavia cobaya",70.0,82.0,86.0
+18,umbrella,54.0,70.0,80.0
+19,"organ, pipe organ",58.0,72.0,84.0
+20,"oboe, hautboy, hautbois",76.0,90.0,90.0
+21,maypole,78.0,86.0,88.0
+22,"goldfish, Carassius auratus",84.0,88.0,92.0
+23,potpie,84.0,92.0,96.0
+24,hourglass,52.0,72.0,82.0
+25,"seashore, coast, seacoast, sea-coast",74.0,84.0,92.0
+26,"computer keyboard, keypad",64.0,84.0,86.0
+27,"Arabian camel, dromedary, Camelus dromedarius",50.0,68.0,76.0
+28,"ice cream, icecream",64.0,72.0,72.0
+29,nail,50.0,70.0,80.0
+30,space heater,44.0,76.0,86.0
+31,cardigan,68.0,76.0,80.0
+32,baboon,40.0,64.0,70.0
+33,snail,58.0,76.0,76.0
+34,coral reef,62.0,76.0,78.0
+35,"albatross, mollymawk",84.0,94.0,96.0
+36,"spider web, spider's web",74.0,82.0,90.0
+37,"sea cucumber, holothurian",58.0,86.0,88.0
+38,"backpack, back pack, knapsack, packsack, rucksack, haversack",64.0,84.0,88.0
+39,Labrador retriever,56.0,80.0,88.0
+40,pretzel,46.0,72.0,74.0
+41,"king penguin, Aptenodytes patagonica",54.0,68.0,74.0
+42,"sulphur butterfly, sulfur butterfly",56.0,88.0,92.0
+43,tarantula,58.0,72.0,76.0
+44,"lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",90.0,92.0,92.0
+45,"pop bottle, soda bottle",86.0,92.0,94.0
+46,banana,48.0,78.0,86.0
+47,sock,72.0,74.0,80.0
+48,"cockroach, roach",46.0,70.0,76.0
+49,"projectile, missile",52.0,62.0,66.0
+50,beer bottle,80.0,94.0,96.0
+51,"mantis, mantid",68.0,88.0,90.0
+52,freight car,84.0,88.0,88.0
+53,guacamole,62.0,72.0,78.0
+54,"remote control, remote",74.0,82.0,86.0
+55,"European fire salamander, Salamandra salamandra",68.0,78.0,82.0
+56,"lakeside, lakeshore",52.0,80.0,82.0
+57,"chimpanzee, chimp, Pan troglodytes",64.0,74.0,78.0
+58,"pay-phone, pay-station",78.0,84.0,88.0
+59,fur coat,68.0,76.0,78.0
+60,alp,74.0,80.0,84.0
+61,"lampshade, lamp shade",54.0,74.0,80.0
+62,torch,54.0,62.0,68.0
+63,abacus,56.0,66.0,76.0
+64,moving van,48.0,62.0,68.0
+65,"barrel, cask",50.0,64.0,78.0
+66,"tabby, tabby cat",62.0,68.0,78.0
+67,goose,42.0,62.0,70.0
+68,"koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",68.0,76.0,82.0
+69,"bullet train, bullet",56.0,76.0,80.0
+70,CD player,58.0,80.0,88.0
+71,teapot,84.0,92.0,92.0
+72,birdhouse,52.0,72.0,78.0
+73,gazelle,56.0,82.0,84.0
+74,"academic gown, academic robe, judge's robe",62.0,82.0,84.0
+75,tractor,68.0,76.0,82.0
+76,"ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",62.0,72.0,78.0
+77,"miniskirt, mini",40.0,62.0,64.0
+78,golden retriever,74.0,80.0,82.0
+79,triumphal arch,50.0,54.0,60.0
+80,cannon,44.0,60.0,66.0
+81,neck brace,92.0,94.0,94.0
+82,sombrero,62.0,74.0,78.0
+83,"gasmask, respirator, gas helmet",52.0,60.0,64.0
+84,"candle, taper, wax light",50.0,64.0,68.0
+85,desk,56.0,74.0,82.0
+86,"frying pan, frypan, skillet",62.0,80.0,90.0
+87,bee,56.0,76.0,80.0
+88,"dam, dike, dyke",46.0,58.0,70.0
+89,"spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish",50.0,72.0,80.0
+90,"police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria",84.0,88.0,88.0
+91,iPod,70.0,76.0,80.0
+92,"punching bag, punch bag, punching ball, punchball",56.0,74.0,78.0
+93,"beacon, lighthouse, beacon light, pharos",60.0,76.0,80.0
+94,jellyfish,50.0,92.0,96.0
+95,wok,50.0,66.0,78.0
+96,potter's wheel,50.0,76.0,88.0
+97,sandal,58.0,68.0,76.0
+98,pill bottle,64.0,80.0,88.0
+99,"butcher shop, meat market",44.0,60.0,70.0
+100,slug,50.0,60.0,68.0
+101,"hog, pig, grunter, squealer, Sus scrofa",66.0,82.0,84.0
+102,"cougar, puma, catamount, mountain lion, painter, panther, Felis concolor",60.0,76.0,80.0
+103,crane,82.0,82.0,86.0
+104,vestment,52.0,74.0,76.0
+105,"dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk",36.0,66.0,72.0
+106,"cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM",40.0,54.0,58.0
+107,mushroom,76.0,86.0,88.0
+108,"jinrikisha, ricksha, rickshaw",86.0,88.0,92.0
+109,water tower,74.0,80.0,82.0
+110,chest,74.0,78.0,80.0
+111,snorkel,66.0,80.0,84.0
+112,"sunglasses, dark glasses, shades",52.0,68.0,74.0
+113,fly,62.0,72.0,74.0
+114,"limousine, limo",58.0,72.0,76.0
+115,"black stork, Ciconia nigra",86.0,92.0,92.0
+116,"dugong, Dugong dugon",56.0,72.0,78.0
+117,"sports car, sport car",64.0,80.0,80.0
+118,water jug,68.0,84.0,88.0
+119,suspension bridge,42.0,66.0,68.0
+120,ox,44.0,62.0,78.0
+121,"ice lolly, lolly, lollipop, popsicle",60.0,82.0,94.0
+122,turnstile,48.0,62.0,72.0
+123,Christmas stocking,58.0,72.0,78.0
+124,broom,86.0,90.0,90.0
+125,scorpion,46.0,66.0,78.0
+126,wooden spoon,68.0,84.0,84.0
+127,"picket fence, paling",68.0,76.0,80.0
+128,rugby ball,64.0,80.0,82.0
+129,sewing machine,64.0,76.0,80.0
+130,steel arch bridge,66.0,76.0,78.0
+131,Persian cat,42.0,66.0,72.0
+132,"refrigerator, icebox",34.0,58.0,74.0
+133,barn,72.0,90.0,92.0
+134,apron,52.0,72.0,80.0
+135,Yorkshire terrier,44.0,58.0,66.0
+136,"swimming trunks, bathing trunks",58.0,66.0,68.0
+137,"stopwatch, stop watch",44.0,66.0,74.0
+138,"lawn mower, mower",46.0,58.0,74.0
+139,"thatch, thatched roof",46.0,62.0,66.0
+140,fountain,54.0,66.0,78.0
+141,"black widow, Latrodectus mactans",56.0,70.0,80.0
+142,"bikini, two-piece",66.0,76.0,76.0
+143,plate,78.0,88.0,90.0
+144,"teddy, teddy bear",56.0,78.0,82.0
+145,barbershop,90.0,98.0,100.0
+146,"confectionery, confectionary, candy store",78.0,92.0,92.0
+147,"beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",54.0,74.0,80.0
+148,scoreboard,52.0,72.0,74.0
+149,orange,64.0,76.0,80.0
+150,"flagpole, flagstaff",42.0,54.0,64.0
+151,"American lobster, Northern lobster, Maine lobster, Homarus americanus",54.0,74.0,80.0
+152,"trolleybus, trolley coach, trackless trolley",46.0,68.0,78.0
+153,drumstick,64.0,86.0,90.0
+154,dumbbell,66.0,74.0,82.0
+155,"brass, memorial tablet, plaque",60.0,76.0,82.0
+156,"bow tie, bow-tie, bowtie",52.0,68.0,70.0
+157,convertible,64.0,74.0,78.0
+158,"bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis",40.0,72.0,78.0
+159,"orangutan, orang, orangutang, Pongo pygmaeus",34.0,42.0,48.0
+160,"American alligator, Alligator mississipiensis",68.0,76.0,78.0
+161,centipede,74.0,84.0,86.0
+162,syringe,56.0,78.0,86.0
+163,go-kart,66.0,82.0,86.0
+164,brain coral,72.0,84.0,88.0
+165,"sea slug, nudibranch",74.0,86.0,90.0
+166,cliff dwelling,90.0,98.0,98.0
+167,mashed potato,70.0,88.0,90.0
+168,viaduct,30.0,48.0,54.0
+169,military uniform,62.0,80.0,84.0
+170,pomegranate,66.0,80.0,84.0
+171,chain,70.0,82.0,86.0
+172,kimono,32.0,50.0,62.0
+173,comic book,80.0,84.0,88.0
+174,trilobite,68.0,84.0,88.0
+175,bison,38.0,52.0,58.0
+176,pole,76.0,82.0,86.0
+177,"boa constrictor, Constrictor constrictor",40.0,68.0,84.0
+178,poncho,72.0,86.0,92.0
+179,"bathtub, bathing tub, bath, tub",44.0,76.0,82.0
+180,"grasshopper, hopper",60.0,70.0,72.0
+181,"walking stick, walkingstick, stick insect",62.0,74.0,76.0
+182,Chihuahua,44.0,72.0,90.0
+183,"tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",68.0,80.0,88.0
+184,"lion, king of beasts, Panthera leo",78.0,92.0,92.0
+185,altar,80.0,88.0,92.0
+186,obelisk,64.0,80.0,86.0
+187,beaker,70.0,86.0,92.0
+188,bell pepper,62.0,84.0,92.0
+189,"bannister, banister, balustrade, balusters, handrail",70.0,86.0,88.0
+190,"bucket, pail",52.0,70.0,86.0
+191,magnetic compass,74.0,86.0,94.0
+192,"meat loaf, meatloaf",64.0,82.0,88.0
+193,gondola,86.0,92.0,96.0
+194,standard poodle,60.0,70.0,76.0
+195,acorn,46.0,62.0,74.0
+196,lifeboat,70.0,90.0,94.0
+197,"binoculars, field glasses, opera glasses",20.0,54.0,66.0
+198,cauliflower,64.0,82.0,90.0
+199,"African elephant, Loxodonta africana",58.0,72.0,82.0
